@@ -26,7 +26,7 @@ I'm a Web Developer & SEO Specialist who enjoys building websites, improving the
 ### Find Me Around the Web
 
 - Portfolio: https://arghounali-portfolio.vercel.app/
-- GitHub: https://github.com/YOUR_USERNAME
+- GitHub: https://github.com/arghoun-ali
 
 ---
 
