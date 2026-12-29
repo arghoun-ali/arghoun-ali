@@ -1,16 +1,33 @@
-## Hi there 👋
 
-<!--
-**arghoun-ali/arghoun-ali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Arghoun Ali
 
-Here are some ideas to get you started:
+I'm a Web Developer & SEO Specialist who enjoys building websites, improving their search visibility, and exploring new ideas. I like working on projects that help me learn, grow, and put my skills into practice.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I Do
+- Web Development
+- Search Engine Optimization (SEO)
+- Website Design & Development
+- Website Performance & Optimization
+
+### Technologies & Tools
+- Next.js
+- React.js
+- JavaScript
+- Tailwind CSS
+- HTML & CSS
+- WordPress
+- Shopify
+
+### A Little More About Me
+- Always learning and exploring new technologies.
+- Interested in building useful and well-structured websites.
+- Focused on improving my development and SEO skills.
+
+### Find Me Around the Web
+
+- Portfolio: https://arghounali-portfolio.vercel.app/
+- GitHub: https://github.com/YOUR_USERNAME
+
+---
+
+Thanks for stopping by!
